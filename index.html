@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한상차림 | 정성 가득 한식 주문</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>🍚 한상차림</h1>
+    <nav>
+        <a href="#home">홈</a>
+        <a href="#menu">메뉴</a>
+        <a href="#cart">장바구니</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p>오늘도 정성 가득한 한 끼</p>
+        <h2>든든하고 맛있는<br>우리의 한식 한 상</h2>
+        <a href="#menu" class="main-btn">메뉴 둘러보기</a>
+    </div>
+</section>
+
+<main>
+    <section id="menu">
+        <h2>한상차림 메뉴</h2>
+        <p class="sub-title">취향에 맞는 맛있는 음식을 골라보세요.</p>
+
+        <div id="category-buttons" class="categories"></div>
+        <div id="menu-list" class="menu-grid"></div>
+    </section>
+
+    <section id="cart">
+        <h2>🛒 장바구니</h2>
+        <div id="cart-list">
+            아직 담은 메뉴가 없습니다.
+        </div>
+        <div class="cart-bottom">
+            <h3>총 주문 금액: <span id="total">0원</span></h3>
+            <button class="order-btn" onclick="orderNow()">주문하기</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>🍚 한상차림</h3>
+    <p>정성을 담아 차리는 맛있는 한 끼</p>
+    <p>Copyright © 2026 한상차림</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
